@@ -2,7 +2,7 @@
   "name": "crm-client-onboarding",
   "display_name": "CRM Client Onboarding",
   "description": "Intake, imports, verification, launch, training, handoff and health",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "category": "capability",
   "provider": "Liberu\\CRM\\ClientOnboarding\\ClientOnboardingServiceProvider",
   "requires": {
